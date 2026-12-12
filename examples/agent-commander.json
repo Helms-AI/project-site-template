@@ -1,0 +1,43 @@
+{
+  "slug": "agent-commander",
+  "name": "Agent Commander",
+  "repository": "Helms-AI/agent-commander",
+  "summary": "Supervise local and remote coding agents, answer questions and follow their progress from one macOS app.",
+  "overview": "Agent Commander gives each worker a conversation where you can review tool results, inspect attachments and send follow-ups. Switch to the agentctl command line to manage sessions from your terminal.",
+  "features": [
+    {
+      "title": "Follow each worker",
+      "description": "Read the conversation, inspect the results and answer questions as they come up."
+    },
+    {
+      "title": "Manage remote sessions",
+      "description": "Supervise workers on your Mac and on hosts you reach over SSH."
+    },
+    {
+      "title": "Share a worker",
+      "description": "In the multiplayer pilot, grant a friend permission for a specific action and revoke access when you're done."
+    }
+  ],
+  "quickstart": {
+    "title": "Open Agent Commander",
+    "description": "On macOS 26 or later, follow the build guide to set up the toolchain and both ACP libraries, then run this from the checkout.",
+    "command": "make run"
+  },
+  "resources": [
+    {
+      "label": "Build guide",
+      "url": "https://github.com/Helms-AI/agent-commander/blob/develop/README.md",
+      "description": "Set up the macOS development tools, check out the companion libraries and launch the app."
+    },
+    {
+      "label": "Two-Mac pilot",
+      "url": "https://github.com/Helms-AI/agent-commander/blob/develop/design/MULTIPLAYER-PILOT.md",
+      "description": "Try sharing a worker with a collaborator on a second Mac."
+    },
+    {
+      "label": "Release guide",
+      "url": "https://github.com/Helms-AI/agent-commander/blob/develop/RELEASING.md",
+      "description": "Learn how the team packages and signs the app for distribution."
+    }
+  ]
+}

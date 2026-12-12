@@ -1,0 +1,43 @@
+{
+  "slug": "sbx",
+  "name": "sbx",
+  "repository": "Helms-AI/sbx",
+  "summary": "Preview how a local app will run, then start a disposable development instance.",
+  "overview": "sbx reads the runtime files in your checkout and explains the plan before you approve it. Each run gets its own ports, data and cleanup journal.",
+  "features": [
+    {
+      "title": "Inspect the app",
+      "description": "See which services your Compose file declares before starting a single container."
+    },
+    {
+      "title": "Review the plan",
+      "description": "Trace each decision and check the tools the app needs before you approve a run."
+    },
+    {
+      "title": "Clean up one run at a time",
+      "description": "Use the run journal to remove the resources that belong to a specific instance."
+    }
+  ],
+  "quickstart": {
+    "title": "Preview a sample app",
+    "description": "From the sbx checkout with Node.js 24 and dependencies installed, inspect the sample plan without starting a container engine.",
+    "command": "./bin/sbx.js plan --explain --tree test/fixtures/kiln"
+  },
+  "resources": [
+    {
+      "label": "Installation guide",
+      "url": "https://github.com/Helms-AI/sbx/blob/main/README.md",
+      "description": "Install the alpha from a GitHub release and walk through your first run."
+    },
+    {
+      "label": "Example sandboxes",
+      "url": "https://github.com/Helms-AI/sbx/blob/main/examples/README.md",
+      "description": "Try examples for Compose, native processes, database seeding and routing."
+    },
+    {
+      "label": "Specification",
+      "url": "https://github.com/Helms-AI/sbx/blob/main/SPEC.md",
+      "description": "Read the rules sbx follows when it plans and runs an instance."
+    }
+  ]
+}

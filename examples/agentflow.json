@@ -1,0 +1,43 @@
+{
+  "slug": "agentflow",
+  "name": "agentflow",
+  "repository": "Helms-AI/agentflow",
+  "summary": "Connect GitHub commits to Jira tickets, software releases and documentation updates in Confluence.",
+  "overview": "Describe the change in a commit message and preview what will happen to the ticket. Developers and coding agents follow the same project rules from the first branch through deployment.",
+  "features": [
+    {
+      "title": "Preview ticket updates",
+      "description": "Check how a commit will affect the linked Jira issue before you commit."
+    },
+    {
+      "title": "Track delivery",
+      "description": "Move tickets through your team's workflow as branches, merges and deployments land."
+    },
+    {
+      "title": "Publish release notes",
+      "description": "Use commit history to calculate the next version and publish release notes to Confluence."
+    }
+  ],
+  "quickstart": {
+    "title": "Check the current task",
+    "description": "With agentflow configured in your repository, check the ticket, CI results and deployments for your branch.",
+    "command": "agentflow status"
+  },
+  "resources": [
+    {
+      "label": "Getting started",
+      "url": "https://github.com/Helms-AI/agentflow/blob/main/README.md",
+      "description": "Install agentflow and follow a task from the first commit through release."
+    },
+    {
+      "label": "Rollout guide",
+      "url": "https://github.com/Helms-AI/agentflow/blob/main/docs/rollout.md",
+      "description": "Plan how to introduce agentflow to your repositories."
+    },
+    {
+      "label": "Client plugins",
+      "url": "https://github.com/Helms-AI/agentflow/blob/main/docs/client-plugins.md",
+      "description": "Connect your coding assistant to the same workflow you use in the terminal."
+    }
+  ]
+}

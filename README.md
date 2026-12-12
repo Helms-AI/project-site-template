@@ -1,0 +1,13 @@
+# Helms AI project site
+
+This starter is derived from [plugin-site-template at 0f07d27](https://github.com/Helms-AI/plugin-site-template/tree/0f07d27321e5eac4a052fb2ff779bdfafe2e67f3). It keeps the React and Vite setup, font licenses, theme initialization, header measurement, strict TypeScript and shared Helms design packages. Project metadata replaces the plugin manifest, marketplace install flow and version coupling.
+
+Use Node 24 and a GitHub Packages identity with read access to the Helms AI packages. Supply `NODE_AUTH_TOKEN` through your environment.
+
+```sh
+npm ci
+npm run check
+npm run dev
+```
+
+The starter renders sbx. See [the adoption guide](docs/index.md) for the configuration, preview and release checks. The template role is `helms-site-project-template`. CI only validates the template. It has no production target.

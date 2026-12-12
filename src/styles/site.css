@@ -1,0 +1,310 @@
+html,
+body {
+  overflow-x: clip;
+  scroll-padding-top: calc(var(--site-header-height, 80px) + var(--space-4));
+}
+body {
+  margin: 0;
+  background: var(--bg-100);
+  color: var(--text-100);
+  font: 400 15px/1.6 var(--font-body, var(--font-sans));
+}
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.skip {
+  position: fixed;
+  z-index: 999;
+  top: 12px;
+  left: 12px;
+  background: var(--bg-200);
+  color: var(--accent-text);
+  padding: 12px;
+}
+.skip:not(:focus) {
+  transform: translateY(-160%);
+}
+.frame {
+  width: min(var(--max), calc(100% - 80px));
+  margin-inline: auto;
+}
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 6vw, 90px);
+  align-items: center;
+}
+.projectHero {
+  padding-block: clamp(48px, 6.3vw, 96px);
+  background-color: var(--bg-000);
+  --project-grid: color-mix(in srgb, var(--line-100) 55%, transparent);
+  background-image:
+    linear-gradient(to right, var(--project-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--project-grid) 1px, transparent 1px),
+    radial-gradient(ellipse at 80% 50%, var(--accent-soft), transparent 48%);
+  background-size:
+    32px 32px,
+    32px 32px,
+    100% 100%;
+}
+main h1,
+main h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  margin: 0;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+main h1 {
+  font-size: var(--font-size-hero);
+  line-height: 1;
+  margin-block: 18px;
+}
+main h2 {
+  font-size: clamp(26px, 3vw, 36px);
+}
+main p {
+  color: var(--text-200);
+  line-height: 1.6;
+  margin: var(--space-4) 0 0;
+  max-width: 58ch;
+}
+main .lead {
+  color: var(--text-100);
+  font-size: clamp(17px, 1.6vw, 21px);
+  max-width: 46ch;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.kicker {
+  color: var(--accent-text);
+  font: 500 12px/1.3 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.kicker + h2 {
+  margin-top: 14px;
+}
+a.kicker:hover {
+  text-decoration: underline;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: var(--space-6);
+}
+.actions a {
+  min-height: var(--size-touch);
+  border-radius: 0;
+}
+.explorer {
+  border: 1px solid var(--line-200);
+  background: var(--bg-100);
+  box-shadow: 8px 8px 0 var(--line-100);
+}
+.explorer h2 {
+  padding: var(--space-5);
+}
+.choices {
+  display: grid;
+  gap: 1px;
+  background: var(--line-200);
+  border-block: 1px solid var(--line-200);
+}
+.choices button {
+  position: relative;
+  display: grid;
+  grid-template-columns: 36px 1fr 24px;
+  gap: 10px;
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  background: var(--bg-200);
+  border: 0;
+  border-left: 3px solid transparent;
+  color: var(--text-100);
+  font: 500 17px/1.4 var(--font-display);
+  padding: 18px var(--space-5);
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.choices button:focus-visible {
+  z-index: 1;
+}
+.choices button span {
+  font: 500 14px var(--font-mono);
+  color: var(--text-200);
+}
+.choices button span:last-child {
+  font-size: 20px;
+}
+.choices button:hover,
+.choices button[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.choices button[aria-pressed='true'] {
+  border-left-color: var(--accent);
+}
+.choices button[aria-pressed='true'] span {
+  color: var(--accent-text);
+}
+.explorer p {
+  padding: var(--space-5);
+  margin: 0;
+  min-height: calc(3.2em + 48px);
+  max-width: none;
+}
+.band {
+  padding-block: clamp(40px, 4.4vw, 72px);
+  border-top: 1px solid var(--line-200);
+}
+.command {
+  min-width: 0;
+}
+.command pre,
+.command code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.resourceList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+.resourceList a {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding-block: 20px;
+  border-top: 1px solid var(--line-200);
+  color: var(--text-200);
+  text-decoration: none;
+}
+.resourceList strong {
+  color: var(--accent-text);
+  font: 500 20px/1.4 var(--font-display);
+}
+.resourceList a:hover strong {
+  text-decoration: underline;
+}
+@media (max-width: 840px) {
+  .frame {
+    width: calc(100% - 44px);
+  }
+  .split,
+  .resourceList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .resourceList {
+    gap: 0;
+  }
+  .choices button {
+    font-size: 16px;
+    padding: 14px 16px;
+    grid-template-columns: 24px 1fr 20px;
+  }
+  .explorer h2,
+  .explorer p {
+    padding: var(--space-4);
+  }
+  .actions {
+    gap: 8px;
+  }
+  .actions a {
+    padding-inline: 14px;
+  }
+}
+
+.actions a:first-child {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.actions a:first-child:hover {
+  background: color-mix(in srgb, var(--accent) 86%, var(--text-100));
+}
+
+.kicker::before {
+  content: '//';
+  color: var(--signal);
+  margin-right: var(--space-2);
+}
+.kicker span,
+.choices button[aria-pressed='true'] span {
+  color: var(--signal);
+}
+.choices button[aria-pressed='true'] {
+  border-left-color: var(--signal-node);
+}
+.resourceList a {
+  position: relative;
+}
+.resourceList a::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--rail-width);
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+      90deg,
+      transparent 35%,
+      var(--accent) 46%,
+      var(--signal-node) 50%,
+      var(--accent) 54%,
+      transparent 65%
+    )
+    50% 0/300% 100% no-repeat;
+}
+.resourceList a:is(:hover, :focus-visible)::before {
+  opacity: 1;
+}
+.resourceList strong span,
+.actions span {
+  display: inline-block;
+  color: inherit;
+}
+.resourceList a:is(:hover, :focus-visible) strong span {
+  color: var(--signal);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .resourceList a:is(:hover, :focus-visible)::before {
+    animation: send var(--dur-signal) var(--ease-standard);
+  }
+  .resourceList strong span,
+  .actions span,
+  .actions a {
+    transition:
+      transform var(--dur-base) var(--ease-out),
+      color var(--dur-fast),
+      background-color var(--dur-fast);
+  }
+  .resourceList a:is(:hover, :focus-visible) strong span,
+  .actions a:last-child:is(:hover, :focus-visible) span {
+    transform: translate(2px, -2px);
+  }
+  .actions a:first-child:is(:hover, :focus-visible) span {
+    transform: translateY(3px);
+  }
+  .actions a:is(:hover, :focus-visible) {
+    transform: translateY(var(--lift-hover-y));
+  }
+  .actions a:active {
+    transform: translateY(0);
+  }
+  @keyframes send {
+    from {
+      background-position: 100% 0;
+    }
+    to {
+      background-position: 0 0;
+    }
+  }
+}
