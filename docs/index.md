@@ -15,7 +15,7 @@ Use [the example](../project.site.json) as a starting point. The template builds
 
 - Set `repository` to the exact `Helms-AI/<slug>`, then supply the matching lower-case `slug`, display `name`, one-sentence `summary` and short `overview`.
 - Each feature needs a distinct `title` and a plain-language `description`. Each resource has a `label`, `description` and unique HTTPS `url`.
-- Include a `quickstart` with a `title`, setup requirements in `description` and a documented `command`. The site displays the command for copying. It never runs it.
+- Include a `quickstart` with a `title`, setup requirements in `description`, a task-specific `harnessPrompt` and the matching `command`. Default every example to **Ask your harness** with the exact command under **CLI**. Include a separate MCP variant for tool calls where available. The site displays the command for copying. It never runs it.
 - The files in `examples/` are content samples only. Verify instructions, requirements and links against the project's current default branch before adoption.
 
 ## Scaffold and check

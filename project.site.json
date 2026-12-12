@@ -21,6 +21,7 @@
   "quickstart": {
     "title": "Preview a sample app",
     "description": "From the sbx checkout with Node.js 24 and dependencies installed, inspect the sample plan without starting a container engine.",
+    "harnessPrompt": "Explain the sbx startup plan for test/fixtures/kiln. Show the service order, health checks and ports without starting containers.",
     "command": "./bin/sbx.js plan --explain --tree test/fixtures/kiln"
   },
   "resources": [

@@ -21,6 +21,7 @@
   "quickstart": {
     "title": "Open Agent Commander",
     "description": "On macOS 26 or later, follow the build guide to set up the toolchain and both ACP libraries, then run this from the checkout.",
+    "harnessPrompt": "Build and launch Agent Commander on this Mac from the current checkout.",
     "command": "make run"
   },
   "resources": [
