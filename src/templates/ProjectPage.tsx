@@ -1,5 +1,5 @@
 import { useState, useEffect, type ReactElement } from 'react';
-import { SiteHeader, SiteFooter, LinkButton, CodeBlock } from '@helms-ai/ui';
+import { SiteHeader, SiteFooter, LinkButton, CommandExample } from '@helms-ai/ui';
 import type { ProjectProps } from '../types';
 import { FeatureExplorer } from '../organisms/FeatureExplorer';
 
@@ -63,7 +63,7 @@ export function ProjectPage({ project }: ProjectProps): ReactElement {
               <h2 id="start-heading">{quickstart.title}</h2>
               <p>{quickstart.description}</p>
             </div>
-            <CodeBlock label="Terminal" language="shell" code={quickstart.command} className="command" />
+            <CommandExample label={quickstart.title} harnessPrompt={quickstart.harnessPrompt} command={quickstart.command} />
           </div>
         </section>
         <section id="resources" className="band" aria-labelledby="resource-heading">

@@ -9,6 +9,7 @@ export interface Resource {
 }
 export interface Quickstart extends Feature {
   readonly command: string;
+  readonly harnessPrompt: string;
 }
 export interface Project {
   readonly slug: string;
@@ -34,7 +35,7 @@ export function validateProject(project: Project): Project {
     summary,
     overview,
     quickstart.title,
-    quickstart.description,
+    quickstart.description, quickstart.harnessPrompt,
     quickstart.command,
     ...features.flatMap((f) => [f.title, f.description]),
     ...resources.flatMap((r) => [r.label, r.description]),

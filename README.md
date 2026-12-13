@@ -4,10 +4,19 @@ This starter is derived from [plugin-site-template at 0f07d27](https://github.co
 
 Use Node 24 and a GitHub Packages identity with read access to the Helms AI packages. Supply `NODE_AUTH_TOKEN` through your environment.
 
+**Ask your harness**
+
+> Do a clean install from the lockfile, run the type checks, tests and production build, then start the local development server and show me the URL.
+
+<details>
+<summary>CLI</summary>
+
 ```sh
 npm ci
 npm run check
 npm run dev
 ```
+
+</details>
 
 The starter renders sbx. See [the adoption guide](docs/index.md) for the configuration, preview and release checks. The template role is `helms-site-project-template`. CI only validates the template. It has no production target.

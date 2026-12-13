@@ -8,6 +8,8 @@ describe('Project site', () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: content.name })).toBeVisible();
     expect(screen.getByRole('link', { name: 'Get started' })).toHaveAttribute('href', '#quickstart');
+    expect(screen.getByText(content.quickstart.harnessPrompt)).toBeVisible();
+    fireEvent.click(screen.getByRole('tab', { name: 'CLI' }));
     expect(screen.getByText(content.quickstart.command)).toBeVisible();
     for (const resource of content.resources)
       expect(screen.getByText(resource.label).closest('a')).toHaveAttribute('href', resource.url);

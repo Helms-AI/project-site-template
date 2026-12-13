@@ -15,14 +15,30 @@ Use [the example](../project.site.json) as a starting point. The template builds
 
 - Set `repository` to the exact `Helms-AI/<slug>`, then supply the matching lower-case `slug`, display `name`, one-sentence `summary` and short `overview`.
 - Each feature needs a distinct `title` and a plain-language `description`. Each resource has a `label`, `description` and unique HTTPS `url`.
-- Include a `quickstart` with a `title`, setup requirements in `description` and a documented `command`. The site displays the command for copying. It never runs it.
+- Include a `quickstart` with a `title`, setup requirements in `description`, a task-specific `harnessPrompt` and the matching `command`. Default every example to **Ask your harness** with the exact command under **CLI**. Include a separate MCP variant for tool calls where available. The site displays the command for copying. It never runs it.
 - The files in `examples/` are content samples only. Verify instructions, requirements and links against the project's current default branch before adoption.
 
 ## Scaffold and check
 
 Use the Helms AI project site workflow to preview the sibling template and create a new `website/` only after review. Keep the project-specific content in `website/project.site.json` thereafter. The root input is a one-time draft. Remove it from the proposed project change after verifying the copy, unless the project independently uses that file. The generated package name is `<slug>-website`. The build package stays private.
 
-Run `npm ci` and `npm run check` from `website/`. Inspect `npm run preview` at desktop and narrow widths. Test the skip link, keyboard feature selection, theme persistence, terminal copy, resource links, title and description. Keep the shared UI and tokens in the lockfile and review updates with these same checks.
+**Ask your harness**
+
+> From website/, install the locked dependencies, check the types, run the tests and build for production. Start the preview server and show me the URL.
+
+<details>
+<summary>CLI</summary>
+
+```sh
+cd website
+npm ci
+npm run check
+npm run preview
+```
+
+</details>
+
+Inspect the preview at desktop and narrow widths. Test the skip link, keyboard feature selection, theme persistence, command tabs, copy behavior, resource links, title and description. Keep the shared UI and tokens in the lockfile and review updates with these same checks.
 
 ## Release separately
 

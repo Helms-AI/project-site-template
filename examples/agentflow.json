@@ -21,6 +21,7 @@
   "quickstart": {
     "title": "Check the current task",
     "description": "With agentflow configured in your repository, check the ticket, CI results and deployments for your branch.",
+    "harnessPrompt": "Show me the Agentflow ticket, CI results and deployment status for my current branch.",
     "command": "agentflow status"
   },
   "resources": [
