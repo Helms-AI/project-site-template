@@ -32,6 +32,7 @@ export function ProjectPage({ project }: ProjectProps): ReactElement {
           { label: 'Overview', href: '#overview' },
           { label: 'Quickstart', href: '#quickstart' },
           { label: 'Resources', href: '#resources' },
+          { label: 'Open Source', href: `https://helms.ai/open-source/#${project.slug}` },
         ]}
       />
       <main id="main" tabIndex={-1}>
