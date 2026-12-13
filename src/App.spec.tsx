@@ -1,9 +1,17 @@
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent, within } from '@testing-library/react';
 import { describe, test, expect } from 'vitest';
 import { App } from './App';
 import content from '../project.site.json';
 import { validateProject } from './types';
 describe('Project site', () => {
+  test('links the primary navigation to the configured project in Open Source', () => {
+    render(<App />);
+    const nav = within(screen.getByRole('navigation', { name: 'Primary' }));
+    const directory = nav.getByRole('link', { name: 'Open Source' });
+    expect(directory).toHaveAttribute('href', `https://helms.ai/open-source/#${content.slug}`);
+    expect(directory).not.toHaveAttribute('target');
+  });
+
   test('shows the project and working quickstart and resource links', () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: content.name })).toBeVisible();

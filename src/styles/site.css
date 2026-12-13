@@ -274,6 +274,11 @@ a.kicker:hover {
 .resourceList a:is(:hover, :focus-visible) strong span {
   color: var(--signal);
 }
+@media (max-width: 360px) {
+  header nav[aria-label="Primary"] > a {
+    padding-inline: var(--space-0-5);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   .resourceList a:is(:hover, :focus-visible)::before {
     animation: send var(--dur-signal) var(--ease-standard);
