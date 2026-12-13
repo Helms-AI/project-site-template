@@ -22,7 +22,23 @@ Use [the example](../project.site.json) as a starting point. The template builds
 
 Use the Helms AI project site workflow to preview the sibling template and create a new `website/` only after review. Keep the project-specific content in `website/project.site.json` thereafter. The root input is a one-time draft. Remove it from the proposed project change after verifying the copy, unless the project independently uses that file. The generated package name is `<slug>-website`. The build package stays private.
 
-Run `npm ci` and `npm run check` from `website/`. Inspect `npm run preview` at desktop and narrow widths. Test the skip link, keyboard feature selection, theme persistence, terminal copy, resource links, title and description. Keep the shared UI and tokens in the lockfile and review updates with these same checks.
+**Ask your harness**
+
+> From website/, install the locked dependencies, check the types, run the tests and build for production. Start the preview server and show me the URL.
+
+<details>
+<summary>CLI</summary>
+
+```sh
+cd website
+npm ci
+npm run check
+npm run preview
+```
+
+</details>
+
+Inspect the preview at desktop and narrow widths. Test the skip link, keyboard feature selection, theme persistence, command tabs, copy behavior, resource links, title and description. Keep the shared UI and tokens in the lockfile and review updates with these same checks.
 
 ## Release separately
 
