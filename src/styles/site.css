@@ -25,6 +25,17 @@ body {
 .skip:not(:focus) {
   transform: translateY(-160%);
 }
+#root header:has(nav[aria-label="Primary"]) > div {
+  width: 100%;
+  max-width: none;
+  padding-inline: var(--space-5);
+  box-sizing: border-box;
+}
+@media (max-width: 760px) {
+  #root header:has(nav[aria-label="Primary"]) > div {
+    padding-inline: var(--space-3);
+  }
+}
 .frame {
   width: min(var(--max), calc(100% - 80px));
   margin-inline: auto;
