@@ -38,7 +38,7 @@ npm run preview
 
 </details>
 
-Inspect the preview at desktop and narrow widths. Test the skip link, keyboard feature selection, theme persistence, command tabs, copy behavior, resource links, title and description. Keep the shared UI and tokens in the lockfile and review updates with these same checks.
+Inspect the preview at desktop and narrow widths. The header should span the viewport with space for the brand and controls at both edges. Keep the content frame centered and check that all navigation links are reachable by keyboard. Test the skip link, keyboard feature selection, theme persistence, command tabs, copy behavior, resource links, title and description. Keep the shared UI and tokens in the lockfile and review updates with these same checks.
 
 ## Release separately
 
