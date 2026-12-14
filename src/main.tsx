@@ -7,6 +7,7 @@ import geist from '@helms-ai/ui/css/fonts/OFL-geist.txt?url&no-inline';
 import geistMono from '@helms-ai/ui/css/fonts/OFL-geist-mono.txt?url&no-inline';
 import spaceGrotesk from '@helms-ai/ui/css/fonts/OFL-space-grotesk.txt?url&no-inline';
 import { StrictMode, useLayoutEffect, type ReactElement } from 'react';
+import { QuotedRequests } from '@helms-ai/ui';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
 
@@ -38,6 +39,8 @@ function Site(): ReactElement {
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Site />
+    <QuotedRequests.Provider value={true}>
+      <Site />
+    </QuotedRequests.Provider>
   </StrictMode>,
 );
