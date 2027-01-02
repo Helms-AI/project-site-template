@@ -15,7 +15,7 @@
     "check": "npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "@helms-ai/tokens": "^0.15.2",
+    "@helms-ai/tokens": "^0.15.3",
     "@helms-ai/ui": "^0.19.7",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
